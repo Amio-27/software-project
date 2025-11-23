@@ -1,8 +1,6 @@
-// API URL - Using FakeStore API for demo
+
 const API_URL = 'https://fakestoreapi.com/products';
 
-// ==================== STATE PATTERN ====================
-// State Pattern: Managing application states (Loading, Loaded, Error)
 
 class AppState {
     constructor() {
